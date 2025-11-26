@@ -1,5 +1,5 @@
 {
-  "name": "sketchfab-mcp-server",
+  "name": "@iflow-mcp/sketchfab-mcp-server-2",
   "version": "1.0.10",
   "description": "A Model Context Protocol (MCP) server for interacting with Sketchfab to find & download 3D models",
   "type": "module",
